@@ -10,7 +10,7 @@ const BEBIDAS = {
   fruit:  { nombre: "Tuki Fruit",  sabores: ["Maracuyá", "Sandía", "Fresa"] }
 };
 
-const PERLAS = ["Mandarina", "Manzana", "Mora", "Redbull", "Frutos rojos", "Limón", "Fresa"];
+const PERLAS = ["Maracuyá", "Manzana", "Mora", "Redbull", "Frutos rojos", "Tapioca"];
 
 function crearEnlaceWhatsApp(texto) {
   let base = "https://wa.me/";
