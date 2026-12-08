@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Inicio | Tuki Boba</title>
+
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-tuki">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+
+          <img src="img/logo-nav.png" alt="Tuki Boba - Inicio" width="56" height="56">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link nav-pastilla activo" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="promociones.html">Promos</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="contactos.html">Contactos</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="ubicacion.html">Ubicación</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link nav-pastilla dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pedir</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="arma-tu-vaso.html">Arma tu vaso</a></li>
+                <li><a class="dropdown-item" href="pedido-envio.html">Pedidos para enviar</a></li>
+                <li><a class="dropdown-item" href="redes-whatsapp.html">WhatsApp y redes</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 text-center text-lg-start">
+
+            <h1 class="display-4 titulo-hero">CADA BURBUJA ES ACTITUD</h1>
+            <p class="lead subtitulo-hero">Bebidas con frutas frescas y perlas explosivas</p>
+            <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+              <a class="btn btn-tuki btn-lg" href="arma-tu-vaso.html">Arma tu vaso</a>
+              <a class="btn btn-tuki btn-lg" href="menu.html">Ver menú</a>
+              <a class="btn btn-tuki btn-lg" href="ubicacion.html">Cómo llegar</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="marco-celeste text-center">
+
+              <img src="img/vasos-inicio.png" class="img-fluid" alt="Vasos de bebidas Tuki Boba con perlas explosivas">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="banner-promo">
+
+          <a href="promociones.html">PROMO 2x1 en Tuki Fruits · miércoles y sábados</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <h2 class="text-center mb-4">¿Cómo pedir?</h2>
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="tarjeta-tuki p-4">
+              <h3 class="h5">1. Arma tu vaso</h3>
+              <p class="mb-0">Elige bebida, sabor y perla explosiva.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="tarjeta-tuki p-4">
+              <h3 class="h5">2. Revisa tu pedido</h3>
+              <p class="mb-0">Tu mensaje se arma solo, listo para copiar.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="tarjeta-tuki p-4">
+              <h3 class="h5">3. Envíalo por WhatsApp</h3>
+              <p class="mb-0">Un clic y nos llega tu pedido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie py-4 mt-5">
+    <div class="container">
+      <div class="row g-3 align-items-center text-center text-md-start">
+        <div class="col-md-4">
+          <strong>Tuki Boba</strong> · Viacha, Bolivia<br>
+
+          Cada burbuja es actitud
+        </div>
+        <div class="col-md-4">
+
+          Horario: 11:00 a 20:00 hs
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="menu.html">Menú</a> ·
+          <a href="arma-tu-vaso.html">Arma tu vaso</a> ·
+          <a href="redes-whatsapp.html">Redes</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/pedido.js"></script>
+</body>
+</html>

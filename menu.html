@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Menú | Tuki Boba</title>
+
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-tuki">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+
+          <img src="img/logo-nav.png" alt="Tuki Boba - Inicio" width="56" height="56">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla activo" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="promociones.html">Promos</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="contactos.html">Contactos</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="ubicacion.html">Ubicación</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link nav-pastilla dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pedir</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="arma-tu-vaso.html">Arma tu vaso</a></li>
+                <li><a class="dropdown-item" href="pedido-envio.html">Pedidos para enviar</a></li>
+                <li><a class="dropdown-item" href="redes-whatsapp.html">WhatsApp y redes</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="cabecera-pagina">
+    <div class="container">
+      <h1>Menú</h1>
+      <p>Elige tu bebida favorita</p>
+    </div>
+  </section>
+
+  <main class="container py-5">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+      <div class="col">
+        <article class="tarjeta-tuki d-flex flex-column">
+          <div class="encabezado">Tuki Té</div>
+
+          <div id="carruselTe" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="img/foto-te-milktea.jpg" class="foto-bebida" alt="Tuki Té Milktea con perlas"></div>
+              <div class="carousel-item"><img src="img/foto-te-verde.jpg" class="foto-bebida" alt="Tuki Té verde con perlas"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselTe" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselTe" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span></button>
+          </div>
+          <div class="p-3 d-flex flex-column flex-grow-1">
+            <p class="mb-2">Té de diferentes sabores con leche</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+            <span class="badge rounded-pill sabor">Menta</span>
+            <span class="badge rounded-pill sabor">Limón</span>
+            <span class="badge rounded-pill sabor">Té verde</span>
+            <span class="badge rounded-pill sabor">Milktea</span>
+            <span class="badge rounded-pill sabor">Fresa</span>
+            </div>
+
+            <a class="btn btn-tuki-rojo mt-auto" href="arma-tu-vaso.html?bebida=te">Elegir</a>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="tarjeta-tuki d-flex flex-column">
+          <div class="encabezado">Tuki Batido</div>
+
+          <div class="foto-bebida sin-foto"><img src="img/logo-circulo.png" alt="Logo de Tuki Boba" width="140" height="140"></div>
+          <div class="p-3 d-flex flex-column flex-grow-1">
+            <p class="mb-2">Batido de leche con frutas</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+            <span class="badge rounded-pill sabor">Durazno</span>
+            <span class="badge rounded-pill sabor">Fresa</span>
+            <span class="badge rounded-pill sabor">Arándano</span>
+            </div>
+
+            <a class="btn btn-tuki-rojo mt-auto" href="arma-tu-vaso.html?bebida=batido">Elegir</a>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="tarjeta-tuki d-flex flex-column">
+          <div class="encabezado">Tuki Frozen</div>
+          <img src="img/foto-frozen.jpg" class="foto-bebida" alt="Tuki Frozen con perlas">
+          <div class="p-3 d-flex flex-column flex-grow-1">
+            <p class="mb-2">Frappe de frutas con hielo</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+            <span class="badge rounded-pill sabor">Durazno</span>
+            <span class="badge rounded-pill sabor">Fresa</span>
+            <span class="badge rounded-pill sabor">Arándano</span>
+            <span class="badge rounded-pill sabor">Maracuyá</span>
+            <span class="badge rounded-pill sabor">Sandía</span>
+            </div>
+
+            <a class="btn btn-tuki-rojo mt-auto" href="arma-tu-vaso.html?bebida=frozen">Elegir</a>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="tarjeta-tuki d-flex flex-column">
+          <div class="encabezado">Tuki Soda</div>
+          <img src="img/foto-soda.jpg" class="foto-bebida" alt="Tuki Soda con perlas verdes">
+          <div class="p-3 d-flex flex-column flex-grow-1">
+            <p class="mb-2">Soda italiana con jarabes</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+            <span class="badge rounded-pill sabor">Menta Spark</span>
+            <span class="badge rounded-pill sabor">Lemon Spark</span>
+            <span class="badge rounded-pill sabor">Pink Spark</span>
+            </div>
+
+            <a class="btn btn-tuki-rojo mt-auto" href="arma-tu-vaso.html?bebida=soda">Elegir</a>
+          </div>
+        </article>
+      </div>
+      <div class="col">
+        <article class="tarjeta-tuki d-flex flex-column">
+          <div class="encabezado">Tuki Fruit</div>
+
+          <div class="foto-bebida sin-foto"><img src="img/logo-circulo.png" alt="Logo de Tuki Boba" width="140" height="140"></div>
+          <div class="p-3 d-flex flex-column flex-grow-1">
+            <p class="mb-2">Jugo de frutas a base de agua</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+            <span class="badge rounded-pill sabor">Maracuyá</span>
+            <span class="badge rounded-pill sabor">Sandía</span>
+            <span class="badge rounded-pill sabor">Fresa</span>
+            </div>
+
+            <a class="btn btn-tuki-rojo mt-auto" href="arma-tu-vaso.html?bebida=fruit">Elegir</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="tarjeta-tuki d-flex flex-column">
+          <div class="encabezado">Perlitas extra</div>
+          <div class="foto-bebida sin-foto"><img src="img/logo-circulo.png" alt="Logo de Tuki Boba" width="140" height="140"></div>
+          <div class="p-3 d-flex flex-column flex-grow-1">
+
+            <p class="mb-3 fs-5 fw-bold">Porción doble de perlitas: 5 Bs</p>
+            <a class="btn btn-tuki-azul mt-auto" href="arma-tu-vaso.html?doble=si">Agregar al pedido</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie py-4 mt-5">
+    <div class="container">
+      <div class="row g-3 align-items-center text-center text-md-start">
+        <div class="col-md-4">
+          <strong>Tuki Boba</strong> · Viacha, Bolivia<br>
+
+          Cada burbuja es actitud
+        </div>
+        <div class="col-md-4">
+
+          Horario: 11:00 a 20:00 hs
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="menu.html">Menú</a> ·
+          <a href="arma-tu-vaso.html">Arma tu vaso</a> ·
+          <a href="redes-whatsapp.html">Redes</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/pedido.js"></script>
+</body>
+</html>

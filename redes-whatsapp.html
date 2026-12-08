@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>WhatsApp y redes | Tuki Boba</title>
+
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-tuki">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+
+          <img src="img/logo-nav.png" alt="Tuki Boba - Inicio" width="56" height="56">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="promociones.html">Promos</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="contactos.html">Contactos</a></li>
+            <li class="nav-item"><a class="nav-link nav-pastilla" href="ubicacion.html">Ubicación</a></li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link nav-pastilla dropdown-toggle activo" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pedir</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="arma-tu-vaso.html">Arma tu vaso</a></li>
+                <li><a class="dropdown-item" href="pedido-envio.html">Pedidos para enviar</a></li>
+                <li><a class="dropdown-item" href="redes-whatsapp.html">WhatsApp y redes</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="cabecera-pagina">
+    <div class="container">
+      <h1>WhatsApp, Facebook e Instagram</h1>
+      <p>Síguenos y haz tu pedido</p>
+    </div>
+  </section>
+
+  <main class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <section class="tarjeta-tuki">
+          <div class="encabezado">WhatsApp</div>
+          <div class="p-3">
+            <p>Pide tu bebida o consulta la promo.</p>
+            <p>Número: <strong data-numero-texto>por confirmar</strong></p>
+
+            <a class="btn btn-whatsapp btn-lg" href="#" data-whatsapp="Hola Tuki Boba, quiero hacer un pedido">Pedir por WhatsApp</a>
+            <p class="small mt-3 mb-0" data-sin-numero>Falta confirmar el número del negocio.</p>
+          </div>
+        </section>
+      </div>
+      <div class="col-md-4">
+        <section class="tarjeta-tuki">
+          <div class="encabezado">Facebook</div>
+          <div class="p-3">
+            <p>Mira nuestras novedades y promos en Facebook: <strong>Tuki Boba</strong>.</p>
+
+            <a class="btn btn-tuki-azul btn-lg" href="https://www.facebook.com/share/1JE2znLc7F/" target="_blank" rel="noopener">Ir a Facebook</a>
+          </div>
+        </section>
+      </div>
+      <div class="col-md-4">
+        <section class="tarjeta-tuki">
+          <div class="encabezado">Instagram</div>
+          <div class="p-3">
+            <p>Fotos y novedades en Instagram: <strong>@tukiboba</strong>.</p>
+
+            <a class="btn btn-tuki-azul btn-lg" href="https://www.instagram.com/tukiboba?rpxt=MTRod2QydGdzcXhwYg==" target="_blank" rel="noopener">Ir a Instagram</a>
+          </div>
+        </section>
+      </div>
+    </div>
+    <p class="text-center mt-4"><a href="contactos.html">Ver todos los contactos</a></p>
+  </main>
+
+  <footer class="pie py-4 mt-5">
+    <div class="container">
+      <div class="row g-3 align-items-center text-center text-md-start">
+        <div class="col-md-4">
+          <strong>Tuki Boba</strong> · Viacha, Bolivia<br>
+
+          Cada burbuja es actitud
+        </div>
+        <div class="col-md-4">
+
+          Horario: 11:00 a 20:00 hs
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="menu.html">Menú</a> ·
+          <a href="arma-tu-vaso.html">Arma tu vaso</a> ·
+          <a href="redes-whatsapp.html">Redes</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/pedido.js"></script>
+</body>
+</html>
